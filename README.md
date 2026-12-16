@@ -27,3 +27,5 @@ While this repository contains **most of my projects**, some older work remains 
 
 # ⚠️ Disclaimer
 **I started actively using GitHub in 2023, and as part of documenting prior work, I have programmatically pushed past projects using Python scripts. Some of these projects are still in the process of being properly structured and documented. This portfolio is a work in progress, and I continuously update it as I refine and expand my repository.**
+
+**Unless otherwise specified, any and all work in this account is mine. If any work was made with the help of Artificial Intelligence I will disclose it in the readme of the respective repository**
