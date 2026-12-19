@@ -6,25 +6,11 @@
 
 💻 My technical interests include embedded software development, microcontrollers, FPGA design, real-time operating systems, control systems, signal processing and autonomous systems. In my spare time, I enjoy developing personal projects, experimenting with new technologies and expanding my practical engineering skills.
 
+📚 I am continuously expanding my knowledge in embedded software, robotics, automotive safety, sensor fusion and modern software development tools. I value curiosity, hands-on learning, collaboration and continuous learning.
 
-## 🛠️ Skills & Technologies:
-✅ C / C++
-✅ Python
-✅ MATLAB / Simulink
-✅ Linux / Embedded Linux
-✅ STM32 / MCU Programming
-✅ FreeRTOS / ERIKA OS
-✅ FPGA / VHDL / SystemVerilog
-✅ KiCad / NI Multisim / NI Ultiboard / PCB Design
-✅ Serial Communication (CAN, UART, SPI, I2C)
-✅ HTML / PHP / MySQL
-✅ Soldering (THT)
+🤝 I am open to new engineering opportunities in Embedded Systems, Software Development, ADAS, Robotics, Automotive, Aerospace and Autonomous Systems, and welcome connections with professionals who share an interest in these fields.
 
-## 📚 I am continuously expanding my knowledge in embedded software, robotics, automotive safety, sensor fusion and modern software development tools. I value curiosity, hands-on learning, collaboration and continuous learning.
-
-## 🤝 I am open to new engineering opportunities in Embedded Systems, Software Development, ADAS, Robotics, Automotive, Aerospace and Autonomous Systems, and welcome connections with professionals who share an interest in these fields.
-
-## 📂 About My Projects
+📂 About My Projects
 My repositories showcase a selection of my academic and personal projects across embedded systems, electronics, software development and other areas of technology.
 
 Beyond traditional engineering projects, I also enjoy exploring game modding, particularly Minecraft, web development, GUI design and other creative programming experiments. Some of these projects can be found on my secondary GitHub profile (WIP).
@@ -32,16 +18,25 @@ Beyond traditional engineering projects, I also enjoy exploring game modding, pa
 ## 🔗 Find me on  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mcquerol)  [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mateo-Ceballos-Querol)  [![SoloLearn](https://img.shields.io/badge/SoloLearn-9b59b6?style=flat&logo=sololearn&logoColor=white)](https://www.sololearn.com/en/profile/14175011)  [![Khan Academy](https://img.shields.io/badge/Khan%20Academy-14BF96?style=flat&logo=khanacademy&logoColor=white)](https://www.khanacademy.org/profile/mcquerol) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=flat&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/17657784/mcquerol) [![W3Schools](https://img.shields.io/badge/W3Schools-04AA6D?style=flat&logo=w3schools&logoColor=white)](https://www.w3profile.com/mcquerol) 
 
-## 🛠️ Technical Skills  
 
-| **Category** | **Skills** |
-|-------------|-----------|
-| **Languages I Know** | ![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=black) ![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white) ![VHDL](https://img.shields.io/badge/-VHDL-00599C?style=flat&logo=&logoColor=white) ![SystemVerilog](https://img.shields.io/badge/-SystemVerilog-FF6600?style=flat&logo=&logoColor=white) |
-| **CAD Tools** | ![KiCad](https://img.shields.io/badge/-KiCad-314CB0?style=flat&logo=kicad&logoColor=white) ![LabVIEW](https://img.shields.io/badge/-LabVIEW-FFDB00?style=flat&logo=multisim&logoColor=black) ![Multisim](https://img.shields.io/badge/-Multisim-0052cc?style=flat&logo=multisim&logoColor=white) ![Ultiboard](https://img.shields.io/badge/-Ultiboard-0052cc?style=flat&logo=multisim&logoColor=white) |
-| **Skills I Want to Learn** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![3D Printing](https://img.shields.io/badge/-3D%20Printing-FF5722?style=flat&logo=3d-printing&logoColor=white) ![Soldering (SMD)](https://img.shields.io/badge/-Soldering%20(SMD)-4CAF50?style=flat&logo=&logoColor=white) |
-| **Simulation Tools** | ![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?style=flat&logo=matlab&logoColor=white) ![Simulink](https://img.shields.io/badge/-Simulink-0076A8?style=flat&logo=matlab&logoColor=white) ![LTSpice](https://img.shields.io/badge/-LTSpice-0052cc?style=flat&logo=&logoColor=white) |
-| **Hardware** | ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?style=flat&logo=raspberry-pi&logoColor=white) ![PIC](https://img.shields.io/badge/-PIC-0033A0?style=flat&logo=microchip-technology&logoColor=white) ![PSoC5](https://img.shields.io/badge/-PSoC5-00A3E0?style=flat&logo=cypress&logoColor=white) ![STM32](https://img.shields.io/badge/-STM32-03234B?style=flat&logo=STMicroelectronics&logoColor=white) ![FPGA](https://img.shields.io/badge/-FPGA-FF6600?style=flat&logo=intel&logoColor=white) |
-|**IDEs/Text Editors**  |  ![Doxygen](https://img.shields.io/badge/doxygen-2C4AA8?style=flat&logo=doxygen&logoColor=white) ![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=flat&logo=Eclipse&logoColor=white) ![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=flat&logo=notepad%2b%2b&logoColor=black) ![Sublime Text](https://img.shields.io/badge/sublime_text-%23575757.svg?style=flat&logo=sublime-text&logoColor=important) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white) 
+## 🛠️ Technical Skills
+
+| **Category** | **Skills & Technologies** |
+|---|---|
+| **Programming Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) |
+| **Hardware Description Languages** | ![VHDL](https://img.shields.io/badge/VHDL-00599C?style=flat) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-FF6600?style=flat) |
+| **Web Development & Databases** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) |
+| **Embedded Hardware & Platforms** | ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white) ![PIC](https://img.shields.io/badge/PIC-CC0000?style=flat) ![PSoC5](https://img.shields.io/badge/PSoC5-00A3E0?style=flat) ![FPGA](https://img.shields.io/badge/FPGA-FF6600?style=flat) ![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=flat&logo=nvidia&logoColor=white) ![BeagleBone Black](https://img.shields.io/badge/BeagleBone_Black-222222?style=flat) |
+| **Operating Systems & RTOS** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Embedded Linux](https://img.shields.io/badge/Embedded_Linux-FCC624?style=flat) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-6DB33F?style=flat) ![ERIKA OS](https://img.shields.io/badge/ERIKA_OS-0078D7?style=flat) |
+| **Communication Protocols & Interfaces** | ![CAN](https://img.shields.io/badge/CAN-00599C?style=flat) ![UART](https://img.shields.io/badge/UART-00599C?style=flat) ![SPI](https://img.shields.io/badge/SPI-00599C?style=flat) ![I2C](https://img.shields.io/badge/I2C-00599C?style=flat) ![GMSL](https://img.shields.io/badge/GMSL-00599C?style=flat) ![MIPI CSI--2](https://img.shields.io/badge/MIPI_CSI--2-00599C?style=flat) |
+| **Automotive & Perception** | ![ADAS](https://img.shields.io/badge/ADAS-1565C0?style=flat) ![4D Radar](https://img.shields.io/badge/4D_Radar-1565C0?style=flat) ![Signal Processing](https://img.shields.io/badge/Signal_Processing-1565C0?style=flat) ![Ego-motion Estimation](https://img.shields.io/badge/Ego--motion_Estimation-1565C0?style=flat) ![Kalman Filters](https://img.shields.io/badge/Kalman_Filters-1565C0?style=flat) |
+| **Electronics & PCB Design** | ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white) ![NI Multisim](https://img.shields.io/badge/NI_Multisim-0052CC?style=flat) ![NI Ultiboard](https://img.shields.io/badge/NI_Ultiboard-0052CC?style=flat) ![PCB Design](https://img.shields.io/badge/PCB_Design-00897B?style=flat) ![THT Soldering](https://img.shields.io/badge/THT_Soldering-00897B?style=flat) |
+| **Simulation & Engineering Tools** | ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat) ![Simulink](https://img.shields.io/badge/Simulink-E87722?style=flat) ![LTSpice](https://img.shields.io/badge/LTSpice-0052CC?style=flat) ![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=flat&logo=labview&logoColor=black) |
+| **Data Analysis & Visualisation** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white) ![Lichtblick](https://img.shields.io/badge/Lichtblick-FF6600?style=for-the-badge) |
+| **Development & Documentation Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Doxygen](https://img.shields.io/badge/Doxygen-2C4AA8?style=flat&logo=doxygen&logoColor=white) |
+| **IDEs & Editors** | ![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=flat) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat&logo=eclipseide&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white) ![Notepad++](https://img.shields.io/badge/Notepad++-90E59A?style=flat&logo=notepadplusplus&logoColor=black) ![Sublime Text](https://img.shields.io/badge/Sublime_Text-575757?style=flat&logo=sublimetext&logoColor=white) |
+| **Currently Expanding My Knowledge** | ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white) ![3D Printing](https://img.shields.io/badge/3D_Printing-FF5722?style=flat) ![SMD Soldering](https://img.shields.io/badge/SMD_Soldering-4CAF50?style=flat) |
+
 
 ## 📊 Top Languages
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=mcquerol&layout=compact&hide_title=true&langs_count=9&theme=default_repocard&hide=tcl,assembly,pawn,labview,csharp,openedge%20abl,sql,gdb,makefile,javascript,css,linker%20script,shell,vue,jupyter%20notebook,stata,hack,mathematica,dockerfile,roff,mercury,limbo,cython,fortran,meson,XLST,powershell&exclude_repo=electronic-gas-pedal-psoc5-erikaos,electronic-clock-psoc5-erikaos,workbook-psoc5,derbot,reaction-game-psoc5-erikaos,kibble-balance,load-flow-studies,dc-dc-converter-simulation-for-solar-model-car,nios2-custom-hw-timer-peripheral,files_interactive_dashboards_with_plotly_and_dash,24ghz-imp165-speed-measurement)](https://github-stats-extended.vercel.app/api/top-langs?username=mcquerol&layout=compact&hide_title=true&langs_count=9&theme=default_repocard)
