@@ -1,9 +1,33 @@
-# 🚀 About Me
-I'm an **Embedded Systems Engineering Student** with a strong foundation in **hardware and firmware development**, currently pursuing a **Master's degree in Electrical Engineering and Information Technology** at Hochschule Darmstadt, Germany. My primary focus is on **real-time embedded systems, low-level programming, and FPGA-based development**.  
+## 🔧 I am an Electrical and Electronics Engineer specialising in Embedded Systems. I recently completed my M.Sc. studies in Electrical Engineering and Information Technology at Hochschule Darmstadt, Germany, and hold a Bachelor of Engineering (Hons) in Electrical and Electronic Engineering from the University of Derby, United Kingdom, where I graduated with First Class Honours.
 
-My passion for **electronics, robotics, and programming** started at an early age and has since grown into both a career and a hobby. I am particularly interested in **Microcontroller-based applications, ADAS as well as space exploration technologies**.  
+## 🚗 Through my internship and Master's thesis at AUMOVIO, I gained hands-on experience in the automotive industry, working with embedded systems, radar technology, sensor data processing and ADAS. My Master's thesis focused on radar-based ego-motion estimation, combining signal processing, embedded computing and intelligent vehicle technologies.
 
-While this repository contains **most of my projects**, some older work remains unarchived due to accessibility constraints. Additionally, my interests extend beyond traditional engineering projects—I have also **explored game mods, particularly in Minecraft, web desig, GUI design and other non-traditional coding experiments** and this can be found on my other github profile. 
+## 🚀 Since an early age, I have been fascinated by robotics, space exploration and technology. Inspired by missions such as NASA's Opportunity Mars rover, I developed a strong curiosity about how things work and how engineering can be used to solve real-world problems. This passion continues to drive my interest in technology and innovation today.
+
+## 💻 My technical interests include embedded software development, microcontrollers, FPGA design, real-time operating systems, control systems, signal processing and autonomous systems. In my spare time, I enjoy developing personal projects, experimenting with new technologies and expanding my practical engineering skills.
+
+
+## 🛠️ Skills & Technologies:
+✅ C / C++
+✅ Python
+✅ MATLAB / Simulink
+✅ Linux / Embedded Linux
+✅ STM32 / MCU Programming
+✅ FreeRTOS / ERIKA OS
+✅ FPGA / VHDL / SystemVerilog
+✅ KiCad / NI Multisim / NI Ultiboard / PCB Design
+✅ Serial Communication (CAN, UART, SPI, I2C)
+✅ HTML / PHP / MySQL
+✅ Soldering (THT)
+
+## 📚 I am continuously expanding my knowledge in embedded software, robotics, automotive safety, sensor fusion and modern software development tools. I value curiosity, hands-on learning, collaboration and continuous learning.
+
+## 🤝 I am open to new engineering opportunities in Embedded Systems, Software Development, ADAS, Robotics, Automotive, Aerospace and Autonomous Systems, and welcome connections with professionals who share an interest in these fields.
+
+## 📂 About My Projects
+My repositories showcase a selection of my academic and personal projects across embedded systems, electronics, software development and other areas of technology.
+
+Beyond traditional engineering projects, I also enjoy exploring game modding, particularly Minecraft, web development, GUI design and other creative programming experiments. Some of these projects can be found on my secondary GitHub profile (WIP).
 
 ## 🔗 Find me on  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mcquerol)  [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mateo-Ceballos-Querol)  [![SoloLearn](https://img.shields.io/badge/SoloLearn-9b59b6?style=flat&logo=sololearn&logoColor=white)](https://www.sololearn.com/en/profile/14175011)  [![Khan Academy](https://img.shields.io/badge/Khan%20Academy-14BF96?style=flat&logo=khanacademy&logoColor=white)](https://www.khanacademy.org/profile/mcquerol) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=flat&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/17657784/mcquerol) [![W3Schools](https://img.shields.io/badge/W3Schools-04AA6D?style=flat&logo=w3schools&logoColor=white)](https://www.w3profile.com/mcquerol) 
