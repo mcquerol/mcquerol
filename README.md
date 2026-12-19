@@ -1,10 +1,10 @@
-## 🔧 I am an Electrical and Electronics Engineer specialising in Embedded Systems. I recently completed my M.Sc. studies in Electrical Engineering and Information Technology at Hochschule Darmstadt, Germany, and hold a Bachelor of Engineering (Hons) in Electrical and Electronic Engineering from the University of Derby, United Kingdom, where I graduated with First Class Honours.
+🔧 I am an Electrical and Electronics Engineer specialising in Embedded Systems. I recently completed my M.Sc. studies in Electrical Engineering and Information Technology at Hochschule Darmstadt, Germany, and hold a Bachelor of Engineering (Hons) in Electrical and Electronic Engineering from the University of Derby, United Kingdom, where I graduated with First Class Honours.
 
-## 🚗 Through my internship and Master's thesis at AUMOVIO, I gained hands-on experience in the automotive industry, working with embedded systems, radar technology, sensor data processing and ADAS. My Master's thesis focused on radar-based ego-motion estimation, combining signal processing, embedded computing and intelligent vehicle technologies.
+🚗 Through my internship and Master's thesis at AUMOVIO, I gained hands-on experience in the automotive industry, working with embedded systems, radar technology, sensor data processing and ADAS. My Master's thesis focused on radar-based ego-motion estimation, combining signal processing, embedded computing and intelligent vehicle technologies.
 
-## 🚀 Since an early age, I have been fascinated by robotics, space exploration and technology. Inspired by missions such as NASA's Opportunity Mars rover, I developed a strong curiosity about how things work and how engineering can be used to solve real-world problems. This passion continues to drive my interest in technology and innovation today.
+🚀 Since an early age, I have been fascinated by robotics, space exploration and technology. Inspired by missions such as NASA's Opportunity Mars rover, I developed a strong curiosity about how things work and how engineering can be used to solve real-world problems. This passion continues to drive my interest in technology and innovation today.
 
-## 💻 My technical interests include embedded software development, microcontrollers, FPGA design, real-time operating systems, control systems, signal processing and autonomous systems. In my spare time, I enjoy developing personal projects, experimenting with new technologies and expanding my practical engineering skills.
+💻 My technical interests include embedded software development, microcontrollers, FPGA design, real-time operating systems, control systems, signal processing and autonomous systems. In my spare time, I enjoy developing personal projects, experimenting with new technologies and expanding my practical engineering skills.
 
 
 ## 🛠️ Skills & Technologies:
